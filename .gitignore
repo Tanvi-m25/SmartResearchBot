@@ -1,0 +1,36 @@
+New-Item -Path . -Name ".gitignore" -ItemType "file"
+```
+
+Add this content to `.gitignore`:
+```
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (CRITICAL - contains API keys)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# FAISS index (optional - can be large)
+*.index
+*.pkl
+
+# Model cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

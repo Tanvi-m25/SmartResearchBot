@@ -1,0 +1,9 @@
+# Create documents.txt with sample content
+Set-Content -Path "documents.txt" -Value @"
+Artificial Intelligence (AI) is a field of computer science focused on creating intelligent machines.
+Machine Learning is a subset of AI that enables systems to learn from data.
+Deep Learning uses neural networks with multiple layers to solve complex problems.
+Retrieval-Augmented Generation (RAG) combines retrieval with generative AI for better responses.
+Python is the most popular programming language for AI and machine learning.
+OpenAI provides powerful language models like GPT-4 for various applications.
+"@
